@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/Source-Attributed-Summarizer`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/Source-Attributed-Summarizer).
+
 # Provenance-Preserving Summariser
 
 A summariser where every sentence carries the span it came from, and the sentences the
